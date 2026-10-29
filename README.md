@@ -1,5 +1,31 @@
 # HASC
 
+
+### 🧠 Core Languages & Frameworks
+![Python](https://shields.io)
+![R](https://shields.io)
+![PyTorch](https://shields.io)
+![TensorFlow](https://shields.io)
+![Scikit-Learn](https://shields.io)
+![Keras](https://shields.io)
+![OpenCV](https://shields.io)
+
+### 📊 Data Engineering & Processing
+![NumPy](https://shields.io)
+![Pandas](https://shields.io)
+![Apache Spark](https://shields.io)
+![Hadoop](https://shields.io)
+
+### ☁️ MLOps & Cloud AI
+![Hugging Face](https://shields.io)
+![MLflow](https://shields.io)
+![Weights & Biases](https://shields.io)
+![AWS](https://shields.io)
+![Google Cloud](https://shields.io)
+
+
+
+
 ## IMPORTANT BOOKS LINKS
 
 ### machine learning book at :- http://14.139.161.31/OddSem-0822-1122/Hands-On_Machine_Learning_with_Scikit-Learn-Keras-and-TensorFlow-2nd-Edition-Aurelien-Geron.pdf
