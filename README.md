@@ -1,27 +1,8 @@
 # HASC
 
+###  AI & Machine Learning Stack
 
-### 🧠 Core Languages & Frameworks
-![Python](https://shields.io)
-![R](https://shields.io)
-![PyTorch](https://shields.io)
-![TensorFlow](https://shields.io)
-![Scikit-Learn](https://shields.io)
-![Keras](https://shields.io)
-![OpenCV](https://shields.io)
-
-### 📊 Data Engineering & Processing
-![NumPy](https://shields.io)
-![Pandas](https://shields.io)
-![Apache Spark](https://shields.io)
-![Hadoop](https://shields.io)
-
-### ☁️ MLOps & Cloud AI
-![Hugging Face](https://shields.io)
-![MLflow](https://shields.io)
-![Weights & Biases](https://shields.io)
-![AWS](https://shields.io)
-![Google Cloud](https://shields.io)
+[![My AI/ML Skills](https://skillicons.dev)](https://skillicons.dev)
 
 
 
