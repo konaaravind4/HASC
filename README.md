@@ -1,8 +1,5 @@
 # HASC
 
-###  AI & Machine Learning Stack
-
-[![My AI/ML Skills](https://skillicons.dev)](https://skillicons.dev)
 
 
 
